@@ -32,5 +32,5 @@ if __name__ == "__main__":
         print("AI Review:")
         print(review)'''
     for code in get_changed_files():
-        print("AI Review:")
+        print("AI Review New:")
         print(review_code_with_ai(code))
